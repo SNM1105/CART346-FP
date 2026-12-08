@@ -43,6 +43,18 @@
       "example": false
     },
     {
+      "path": "beautifulfailure",
+      "title": "Fractured Time",
+      "group": "Beautiful Failure",
+      "theme": "Finding beauty in chaos, imperfection, and failure",
+      "members": [
+        "Aran Scherzer",
+        "Xueyi Xia",
+        "Ashany Sithat"
+      ],
+      "example": false
+    },
+    {
       "path": "foreign-device",
       "title": "Coffee Machine Life",
       "group": "Foreign Device",
@@ -86,6 +98,18 @@
         "Alex Chardon",
         "Jake Hayduk",
         "Kai Maquivar"
+      ],
+      "example": false
+    },
+    {
+      "path": "non-existent-speech",
+      "title": "BeyondWords",
+      "group": "Swagulicious",
+      "theme": "A language no one speaks",
+      "members": [
+        "Simon Medalssy",
+        "Ash Oest O'Leary",
+        "Sama Hojabri"
       ],
       "example": false
     }
